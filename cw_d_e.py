@@ -1,6 +1,5 @@
 #Author: W.R.U.Yasasmie
 #Date: 2024.12.24
-#Student ID: 20240878 / w2121113
 # Reference:
 # - W3Schools Pathfinder: https://pathfinder.w3schools.com/
 
@@ -291,7 +290,7 @@ if __name__ == "__main__":
 
         # Create the file name using the extracted components
         file_name = f"traffic_data{date}.csv"
-        file_path = os.path.join(r"C:\Users\ASUS\Desktop\CW SD\cw",file_name)
+        file_path = os.path.join(file_name)
         print(f"Processing file: {file_path}")
         
         # Display results for each processed file
@@ -436,7 +435,7 @@ class MultiCSVProcessor:
         """
         Initializes the application for processing multiple CSV files.
         """
-        self.base_directory = r"C:\\Users\\ASUS\\Desktop\\CW SD\\cw\\cw de"
+        self.base_directory = file_path
         self.traffic_data = {}
 
     def load_csv_file(self, file_path):
